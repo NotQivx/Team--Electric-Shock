@@ -8,4 +8,6 @@ This was a collaborative project for **[Ai_Tangible_Interfaces]**.
 *   **[Me]:** 
 *   **[Aniruddha Das]:** 
 *   **[Eeshitvaa]:** 
-*   **[Manjot]:** 
+*   **[Manjot]:**
+  
+View the Live Website Here: https://notqivx.github.io/Team--Electric-Shock/
